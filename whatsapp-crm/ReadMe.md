@@ -1,0 +1,10 @@
+-- Users (sellers)
+-- Customers
+-- Products
+-- Inventory
+-- Messages
+-- Conversations
+-- Orders
+-- Interactions
+-- Categories
+-- Tags
